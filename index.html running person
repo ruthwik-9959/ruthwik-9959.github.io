@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Boy Running at 100 km/h</title>
+<style>
+    body {
+        margin: 0;
+        background: linear-gradient(skyblue, white);
+        overflow: hidden;
+        font-family: Arial;
+    }
+
+    h2 {
+        text-align: center;
+        color: darkblue;
+    }
+
+    .speed {
+        text-align: center;
+        font-size: 25px;
+        color: red;
+        font-weight: bold;
+    }
+
+    .road {
+        position: absolute;
+        bottom: 50px;
+        width: 100%;
+        height: 10px;
+        background: black;
+    }
+
+    .boy {
+        position: absolute;
+        bottom: 60px;
+        left: -100px;
+        font-size: 70px;
+        animation: run 2s linear infinite;
+    }
+
+    @keyframes run {
+        from {
+            left: -100px;
+        }
+        to {
+            left: 100%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<h2>Boy Running in a Straight Line</h2>
+
+<div class="speed">Speed: 100 km/h</div>
+
+<div class="boy">🏃‍♂️</div>
+
+<div class="road"></div>
+
+</body>
+</html>
